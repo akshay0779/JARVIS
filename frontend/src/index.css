@@ -1,0 +1,66 @@
+:root {
+  --bg-primary: #02060c;
+  --bg-secondary: #050d17;
+  --bg-panel: rgba(6, 16, 28, 0.84);
+  --bg-card: rgba(9, 21, 36, 0.78);
+  --hud-cyan: #00e5ff;
+  --hud-cyan-soft: rgba(0, 229, 255, 0.16);
+  --hud-cyan-border: rgba(0, 229, 255, 0.34);
+  --hud-gold: #ffaa2b;
+  --hud-gold-soft: rgba(255, 170, 43, 0.16);
+  --hud-gold-border: rgba(255, 170, 43, 0.45);
+  --text-primary: #e8f6ff;
+  --text-secondary: #8fb4cc;
+  --text-muted: #52738c;
+  --status-online: #22e59a;
+  --status-warn: #ffbe3b;
+  --status-error: #ff5c72;
+  --font-display: 'Orbitron', 'Segoe UI', sans-serif;
+  --font-ui: 'Rajdhani', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, monospace;
+  font-family: var(--font-ui);
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-primary);
+  background-image:
+    radial-gradient(circle at 18% 35%, rgba(0, 229, 255, 0.1), transparent 42%),
+    radial-gradient(circle at 82% 72%, rgba(255, 170, 43, 0.08), transparent 45%),
+    linear-gradient(rgba(0, 229, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 255, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 38px 38px, 38px 38px;
+  color: var(--text-primary);
+  overflow: hidden;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 229, 255, 0.03);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 229, 255, 0.35);
+}

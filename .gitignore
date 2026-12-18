@@ -1,0 +1,31 @@
+# Secrets & environment
+.env
+backend/.env
+*.env
+!*.env.example
+!backend/.env.example
+
+# Python / Backend
+backend/venv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Runtime user data & logs (private contacts, chat history, training data)
+backend/data/*.json
+backend/data/*.tmp
+logs/
+*.log
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
